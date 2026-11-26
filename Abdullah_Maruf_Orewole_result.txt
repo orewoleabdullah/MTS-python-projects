@@ -1,0 +1,18 @@
+=======================================================
+SEMESTER RESULT
+=======================================================
+Name       : Abdullah Maruf Orewole
+Department : Computer Sceince and Cybersecurity
+-------------------------------------------------------
+Course      Unit  Score   Grade  Point  GP
+-------------------------------------------------------
+COS 101     3     70.0    A      5      15
+STA         3     80.0    A      5      15
+PHY         2     54.0    C      3      6
+CYB         3     80.0    A      5      15
+-------------------------------------------------------
+Total Credit Units : 11
+Total Grade Points : 51
+GPA                : 4.64
+Class of Degree    : First Class
+=======================================================
