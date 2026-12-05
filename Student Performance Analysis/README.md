@@ -60,18 +60,12 @@ Student Performance Analysis/
 ### 1. Install Python dependencies
 
 ```bash
-pip install numpy pandas matplotlib jupyter
+pip install numpy pandas matplotlib
 ```
 
-### 2. Open the project
+### 2. Open the project in Google Colab
 
-Start Jupyter Notebook from this folder:
-
-```bash
-jupyter notebook
-```
-
-Then open `Student_Performance_Analysis_Sysytem_.ipynb`.
+Upload `Student_Performance_Analysis_Sysytem_.ipynb` and `StudentsPerformance.csv` to Google Colab.
 
 Keep `StudentsPerformance.csv` in the same folder as the notebook so that this line works:
 
@@ -94,3 +88,7 @@ The observed average scores for the three subjects are approximately:
 - Writing: 68.05
 
 Students perform best on average in reading, while mathematics has the lowest average score. The notebook also identifies the highest and lowest overall performers and visualizes how students are distributed across the performance categories.
+
+## Author
+
+Abdullah Orewole for MTS Pre Summit Bootcamp '26
