@@ -44,7 +44,7 @@ The dataset contains no missing values.
 - NumPy
 - Pandas
 - Matplotlib
-- Jupyter Notebook or Google Colab
+- Google Colab
 
 ## Project Structure
 
