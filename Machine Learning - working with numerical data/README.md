@@ -1,6 +1,6 @@
 # Week 3 Assignment: Student Performance Analysis
 
-This project contains a Jupyter/Colab notebook that explores the instructor-provided `StudentsPerformance.csv` dataset.
+This project contains a Jupyter/Colab notebook that explores the provided `StudentsPerformance.csv` dataset.
 
 ## Contents
 
